@@ -1,0 +1,50 @@
+{
+    "player": {
+        "name": "Adventurer",
+        "health": 100,
+        "inventory": {
+            "torch": {
+                "lit": true
+            }
+        }
+    },
+    "world": {
+        "location": "Dark Corridor",
+        "visited_locations": [
+            "Abandoned Castle Gate",
+            "Castle Entrance Hall",
+            "Dark Corridor"
+        ]
+    },
+    "quests": [],
+    "history": [
+        {
+            "action": "open",
+            "response": "The dungeon master does not understand that action yet."
+        },
+        {
+            "action": "open gate",
+            "response": "The old iron gate creaks open. You step into the Castle Entrance Hall."
+        },
+        {
+            "action": "look",
+            "response": "Dust covers the cracked stone floor. Torn banners hang from the walls.\nYou see: torch.\nExits: Abandoned Castle Gate, Dark Corridor."
+        },
+        {
+            "action": "take torch",
+            "response": "You picked up the torch."
+        },
+        {
+            "action": "look",
+            "response": "Dust covers the cracked stone floor. Torn banners hang from the walls.\nThere are no visible items here.\nExits: Abandoned Castle Gate, Dark Corridor."
+        },
+        {
+            "action": "go dark corridor",
+            "response": "You move to the Dark Corridor."
+        },
+        {
+            "action": "turn on torch",
+            "response": "You light the torch. Warm orange light fills the dark hall."
+        }
+    ]
+}
